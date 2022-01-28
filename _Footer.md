@@ -2,5 +2,5 @@
 |------|---|-------|------|------|
 |1|Jyoti|Dancing|![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/WhatsApp%20Image%202022-01-28%20at%201.04.16%20PM.jpeg?raw=true)|Civil|
 |2|Arun|Cricket||Mechanical|
-|3|Anand|Kabbadi||Civil|
+|3|Anand|Kabbadi|![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/IMG_20211226_163157_529%20(4).jpg?raw=true)|Civil|
 |4|Krish|Football||Chemical|
