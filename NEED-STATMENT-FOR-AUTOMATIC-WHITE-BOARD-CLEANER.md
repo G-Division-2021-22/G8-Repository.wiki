@@ -40,7 +40,7 @@
     Table 4:Identified constraints  
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
-|1|Machine should be clean a 2 -3 board at a time|
+|1|Machine should be able to clean white board in short time|
 |2|Machine should be less weighted|
 |3|Machine should be smart working and magnet with the weightboard|
 |4|The machine should  work for 4 to 5 hr continuously|
