@@ -1,3 +1,4 @@
+## Pugh Chart
 Design objectives|Weight|Rolar WC|Brush WC|Magnet WC|SW WC|
 -----------------|------|--------|--------|---------|-----|
 Astetics|6|D|+|-|++|
