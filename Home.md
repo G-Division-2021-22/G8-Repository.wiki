@@ -3,5 +3,5 @@
 |-----|----|-------|-----|-----|
 |1|Anand K|Sports|Handigund||
 |2|Arun L|Sports|Kittur|
-|3|Krish R|Reading|Belguam|
+|3|Krish R|Reading|Belguam|![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/WhatsApp%20Image%202022-01-28%20at%201.05.32%20PM.jpeg)|
 |4|Jyoti M|Dancing|Raibag|![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/WhatsApp%20Image%202022-01-28%20at%201.04.16%20PM.jpeg)|
