@@ -1,7 +1,7 @@
 ## Pugh Chart
-Design objectives|Weight|Rolar WC|Brush WC|Magnet WC|SW WC|
+Design objectives|Weight|Roller WC|Brush WC|Magnet WC|SW WC|
 -----------------|------|--------|--------|---------|-----|
-Astetics|6|D|+|-|++|
+Asthetics|6|D|+|-|++|
 Cost|4|D|0|0|-|
 Installation|7|D|-|+|++|
 Safety|3|D|0|0|0|
