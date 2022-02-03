@@ -11,3 +11,4 @@ Space|6|D|0|0|++|
 ## Concept Drawing of Team
 ![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/anand%20gitub.jpeg)
 ![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/arun.jpeg)
+![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/jyoti%2012.jpeg)
