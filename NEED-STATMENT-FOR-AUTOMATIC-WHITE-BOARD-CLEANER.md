@@ -52,6 +52,5 @@
      Table 5:Identified functions
 
 ## Function Tree
-![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/function%20tree1.jpg)
 
 
