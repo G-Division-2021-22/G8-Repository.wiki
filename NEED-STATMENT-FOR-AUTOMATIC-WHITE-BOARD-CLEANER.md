@@ -50,7 +50,8 @@
 ## 1.5 ESTABLISH FUNCTIONS|
      Step 1:Preapare a list of design functions
      Table 5:Identified functions
-|SL.No|Functions|
-|-----|---------|
+
+## Function Tree
+![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/function%20tree1.jpg)
 
 
