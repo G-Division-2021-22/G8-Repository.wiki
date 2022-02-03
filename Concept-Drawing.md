@@ -7,3 +7,6 @@ Safety|3|D|0|0|0|
 Ease of use|9|D|+|+|++|
 Maintance|7|D|-|--|--|
 Space|6|D|0|0|++|
+
+## Concept Drawing of Team
+![](https://github.com/G-Division-2021-22/G8-Repository/blob/main/anand%20gitub.jpeg)
