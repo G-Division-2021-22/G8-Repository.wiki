@@ -26,3 +26,5 @@
 
 7.dc motor
 
+![image](https://user-images.githubusercontent.com/97504045/161085922-4912ca16-7820-4ed9-b7a3-6a890b908be0.png)
+
