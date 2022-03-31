@@ -1,4 +1,19 @@
-3. FUNCTION TREE
+ 
+2. ESTABLISHING FUNCTIONS
+ 1. Indicate after cleaning
+
+ 2. Holding the board
+
+ 3. Holding the duster
+
+ 4. Moving duster
+
+ 5. Cleaning the board
+
+ 6. Reading the user input
+
+ 7. Holding the switch
+
 FT4
 
 4. Morphological Chart.
