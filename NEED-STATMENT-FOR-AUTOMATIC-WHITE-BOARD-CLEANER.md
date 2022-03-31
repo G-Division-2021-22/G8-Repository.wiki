@@ -7,7 +7,7 @@
 |-----|---------|------|-----------------------------|
 |1.|Should the machine be automatic or manual?|The machine should be automatic| Objective|
 |2.|Should the machine be portable or fixed?| The machine should be portable| Objective|
-|3.|What should be the maximum weight of Machine?|2 motors with 3 kg|Constraint|
+|3.|What should be the maximum weight of Machine?|1 motors about 30 rpm|Constraint|
 |4.|Work of the machine?| To clean the board| Function|
 |5.|Budget of the machine?|near about 2000 to 3000|Constraint|
 |6.|How many board to be clean at one time|One board|Constraint|
