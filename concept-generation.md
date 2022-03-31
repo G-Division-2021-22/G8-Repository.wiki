@@ -1,5 +1,5 @@
  
-# # #  ESTABLISHING FUNCTIONS
+#   ESTABLISHING FUNCTIONS
  1. Indicate after cleaning
 
  2. Holding the board
