@@ -14,7 +14,9 @@
 
 4.pinion
 
-5.rack and pinion mechanism
+![image](https://user-images.githubusercontent.com/97504045/161085206-8abd99fc-bf00-404b-9be1-53946fdf6891.png)
+
+5.rack and pinion assembly
 
 6.duster
 
