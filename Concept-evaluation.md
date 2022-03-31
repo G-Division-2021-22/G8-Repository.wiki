@@ -21,6 +21,9 @@
 
 # SELECTED DESIGN
 
+![rack and pinion mechanism](https://user-images.githubusercontent.com/97504045/161110667-e86dbe60-19c7-48f5-87dd-88bf865eea65.jpeg)
+
+
 
 
 
