@@ -13,16 +13,9 @@
 |6.|How many board to be clean at one time|One board|Constraint|
 |9.|Time given to manufacture the machine?|Within 2 to 3 month we should manufacture machine| Constraint|
 |10.|What other feauters are expected|Swiperwhite to stick to the whiteboard magnets|Constarint|
-## 1.2 BASIC SURVEY AND REQUIREMENTS
-   Table 2:Observation from literature survey
-|SL.NO|OBSE
-|-----|-----------------------|------------
-|1|No of board to be taken| The machine should clean the white board in short time |
-|2|Weight of the Machine|Its weight is near about 2 to 3 kg|
-|3|Machine should work on power battery or switch board|The machine should work on power battery only|
-|4|The machine cost|The machine cost should be affordable to the customer|
-|5|Should the machine should be automatically or manual|The machine should be automatically|
-## 1.3 IDENTIFYING CLIENT OBJECTIVES
+
+   
+## 1.2 IDENTIFYING CLIENT OBJECTIVES
   Step 1:Prepare a list of design objectives
   Table 3:Objectives identified
 |SL.NO|OBJECTIVES|
@@ -35,7 +28,7 @@
 |6|Machine should be portable|
 #### PROBLEM DEFINATION VERSION 1.1;
   Design a automatic whiteboard cleaner machine .which is able to do accuarate and sound less working process.It should be portable and user friendly.
-## 1.4 IDENTIFY CONSTRAINTS
+## 1.3 IDENTIFY CONSTRAINTS
     Step 1:Preapare a list of desgin constraints.
     Table 4:Identified constraints  
 |SL.NO|CONSTRAINTS|
