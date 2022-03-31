@@ -16,7 +16,6 @@
 
 3.FUNCTION TREE
 
-https://github.com/D-Division-2019-2020-Odd/Repo-04/raw/master/FUNCTION%20TREE%204.svg
 
 ![function tree](https://user-images.githubusercontent.com/97504045/161048107-4bbbafdc-87af-49c7-8e4a-b4cbf4518acb.jpeg)
 
