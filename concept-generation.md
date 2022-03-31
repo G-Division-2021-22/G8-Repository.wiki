@@ -21,6 +21,6 @@ https://github.com/D-Division-2019-2020-Odd/Repo-04/raw/master/FUNCTION%20TREE%2
 ![function tree](https://user-images.githubusercontent.com/97504045/161048107-4bbbafdc-87af-49c7-8e4a-b4cbf4518acb.jpeg)
 
 4. Morphological Chart.
-|Function|Mean_1|Mean_2|Mean_3|Mean_4|
-|--------|------|------|------|------|
+1.Rack and Pinion
+
 ![image](https://user-images.githubusercontent.com/97504045/161067434-c9712dbc-5c61-407b-a022-4c16af1a52dd.png)
