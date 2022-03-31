@@ -44,7 +44,8 @@
 
 # DESIGN IDEA 2
 
-![Uploading rack and pinion.jpeg…]()
+![rack and pinion mechanism](https://user-images.githubusercontent.com/97504045/161108981-c3cd18b5-0fcc-4e50-8862-7140aed8b970.jpeg)
+
 
 
 
