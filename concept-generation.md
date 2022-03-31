@@ -14,7 +14,7 @@
 
  7. Holding the switch
 
-FT4
+3.FUNCTION TREE
 
 4. Morphological Chart.
 Function	Mean-1	Mean-2	Mean-3	Mean-4
