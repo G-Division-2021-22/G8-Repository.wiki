@@ -18,6 +18,8 @@
 
 5.rack and pinion assembly
 
+![image](https://user-images.githubusercontent.com/97504045/161085443-20354cc9-49e1-4496-9eeb-b9f415b89790.png)
+
 6.duster
 
 7.dc motor
