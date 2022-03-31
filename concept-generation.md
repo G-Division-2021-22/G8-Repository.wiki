@@ -17,7 +17,8 @@
 # 3.FUNCTION TREE
 
 
-![function tree](https://user-images.githubusercontent.com/97504045/161048107-4bbbafdc-87af-49c7-8e4a-b4cbf4518acb.jpeg)
+![function tree](https://user-images.githubusercontent.com/97504045/161112338-9a2ac878-cea2-47fd-a3af-2f591f946394.jpeg)
+
 
 # 4. Morphological Chart.
 
