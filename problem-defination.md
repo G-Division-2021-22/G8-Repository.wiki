@@ -1,4 +1,5 @@
-2.FUNCTIONS
+2.FUNCTIONS 
+
 1.Read user input.
 
 2.Clean the board.
