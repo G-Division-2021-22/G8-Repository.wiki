@@ -38,11 +38,11 @@
 
 ![image](https://user-images.githubusercontent.com/97504045/161069309-103df01e-3187-4166-9661-14f431abec45.png)
 
-DESIGN IDEA 1
+# DESIGN IDEA 1
 
 ![LINKAGE MECHANISM](https://user-images.githubusercontent.com/97504045/161071438-230c7330-8492-42b3-9088-4cb9d0705eea.jpeg)
 
-DESIGN IDEA 2
+# DESIGN IDEA 2
 
 
 
