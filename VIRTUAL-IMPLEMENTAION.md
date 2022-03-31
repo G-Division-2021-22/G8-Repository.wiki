@@ -10,6 +10,8 @@
 
 3.rack
 
+![image](https://user-images.githubusercontent.com/97504045/161084992-e11084f3-d6bf-45f0-b5da-6fd96d2661d2.png)
+
 4.pinion
 
 5.rack and pinion mechanism
