@@ -22,7 +22,7 @@ https://github.com/D-Division-2019-2020-Odd/Repo-04/raw/master/FUNCTION%20TREE%2
 
 4. Morphological Chart.
 
-1.Rack and Pinion
+1.RACK and PINION
 
 ![image](https://user-images.githubusercontent.com/97504045/161067434-c9712dbc-5c61-407b-a022-4c16af1a52dd.png)  
 
@@ -34,4 +34,9 @@ https://github.com/D-Division-2019-2020-Odd/Repo-04/raw/master/FUNCTION%20TREE%2
 3.WHITE BOARD
 
 ![image](https://user-images.githubusercontent.com/97504045/161068164-3c210936-0204-4aca-8108-668813c3f63c.png)
+
+4.DISPLAY
+
+![image](https://user-images.githubusercontent.com/97504045/161069309-103df01e-3187-4166-9661-14f431abec45.png)
+
 
