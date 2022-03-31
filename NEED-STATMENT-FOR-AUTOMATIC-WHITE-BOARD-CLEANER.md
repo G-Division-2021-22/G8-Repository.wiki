@@ -15,7 +15,7 @@
 |10.|What other feauters are expected|Swiperwhite to stick to the whiteboard magnets|Constarint|
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
    Table 2:Observation from literature survey
-|SL.NO|OBSERVATION FROM SURVEY|REQUIREMENTS|
+|SL.NO|OBSE
 |-----|-----------------------|------------
 |1|No of board to be taken| The machine should clean the white board in short time |
 |2|Weight of the Machine|Its weight is near about 2 to 3 kg|
@@ -46,11 +46,6 @@
 |4|The machine should  work for 4 to 5 hr continuously|
 |5|cost of the machine will be near about 2k to 3k|
 #### PROBLEM DEFINATION VERSION  1.2:
-  Design of automatic whiteboard cleaner machine .which is able to do accurate and soundless working process.It should be portable and user friendly.machine must not exceed the voulume .It should be able to clean the board in short time.The budget should be near about 3k.It working hour should be 5 to 6 hrs continiously|
-## 1.5 ESTABLISH FUNCTIONS|
-     Step 1:Preapare a list of design functions
-     Table 5:Identified functions
-
-## Function Tree
+  Design of automatic whiteboard cleaner machine .which is able to do accurate and soundless working process.It should be portable and user friendly.machine must not exceed the voulume .It should be able to clean the board in short time.The budget should be near about 3k.It working hour should be 5 to 6 hrs continious
 
 
