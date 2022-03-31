@@ -44,7 +44,9 @@
 
 # DESIGN IDEA 2
 
-![rack and pinion mechanism](https://user-images.githubusercontent.com/97504045/161108981-c3cd18b5-0fcc-4e50-8862-7140aed8b970.jpeg)
+![rack and pinion mechanism](https://user-images.githubusercontent.com/97504045/161110534-280957ba-1d4b-4dec-9f3d-eda1fa70672b.jpeg)
+
+
 
 
 
