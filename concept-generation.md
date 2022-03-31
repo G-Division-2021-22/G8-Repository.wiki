@@ -45,6 +45,7 @@ DESIGN IDEA 1
 DESIGN IDEA 2
 |Sr no|objectives|weights|
 |-----|----------|-------|
+|1|cleaning|8|
 
 
 
