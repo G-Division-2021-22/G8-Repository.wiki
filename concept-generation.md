@@ -45,7 +45,10 @@ DESIGN IDEA 1
 DESIGN IDEA 2
 |Sr no|objectives|weights|
 |-----|----------|-------|
-|1|cleaning|8|
+|1|cleaning efficiency|8|
+|2|portable|7|
+|3|cleaning speed|6|
+|4|modular|6|
 
 
 
