@@ -1,10 +1,10 @@
  
-2. ESTABLISHING FUNCTIONS
- 1. Indicate after cleaning
+# # #  ESTABLISHING FUNCTIONS
+ #  Indicate after cleaning
 
- 2. Holding the board
+ #  Holding the board
 
- 3. Holding the duster
+ #  Holding the duster
 
  4. Moving duster
 
