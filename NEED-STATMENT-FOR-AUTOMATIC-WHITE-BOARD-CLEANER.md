@@ -16,8 +16,7 @@
 
    
 ## 1.2 IDENTIFYING CLIENT OBJECTIVES
-  Step 1:Prepare a list of design objectives
-  Table 3:Objectives identified
+  
 |SL.NO|OBJECTIVES|
 |-----|----------|
 |1|Machine should be good looking|
@@ -40,5 +39,13 @@
 |5|cost of the machine will be near about 2k to 3k|
 #### PROBLEM DEFINATION VERSION  1.2:
   Design of automatic whiteboard cleaner machine .which is able to do accurate and soundless working process.It should be portable and user friendly.machine must not exceed the voulume .It should be able to clean the board in short time.The budget should be near about 3k.It working hour should be 5 to 6 hrs continious
+
+# FUNCTIONS
+
+1.Read user input
+
+2.Clean the board
+
+3.Indicate the completion of the process
 
 
