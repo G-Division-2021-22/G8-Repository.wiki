@@ -24,9 +24,14 @@ https://github.com/D-Division-2019-2020-Odd/Repo-04/raw/master/FUNCTION%20TREE%2
 
 1.Rack and Pinion
 
-![image](https://user-images.githubusercontent.com/97504045/161067434-c9712dbc-5c61-407b-a022-4c16af1a52dd.png)
+![image](https://user-images.githubusercontent.com/97504045/161067434-c9712dbc-5c61-407b-a022-4c16af1a52dd.png)  
 
-2.WHITE BOARD
+2.SWITCH
+
+![image](https://user-images.githubusercontent.com/97504045/161068579-05e8ca4b-61f5-43ac-85f6-c3d14435b02b.png)
+
+
+3.WHITE BOARD
 
 ![image](https://user-images.githubusercontent.com/97504045/161068164-3c210936-0204-4aca-8108-668813c3f63c.png)
 
