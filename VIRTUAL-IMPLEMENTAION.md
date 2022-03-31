@@ -22,5 +22,7 @@
 
 6.duster
 
+![image](https://user-images.githubusercontent.com/97504045/161085715-0873c67e-bdd7-45d9-b9eb-419f9a4515f8.png)
+
 7.dc motor
 
