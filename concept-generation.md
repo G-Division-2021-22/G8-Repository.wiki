@@ -14,12 +14,12 @@
 
  7. Holding the switch
 
-3.FUNCTION TREE
+# 3.FUNCTION TREE
 
 
 ![function tree](https://user-images.githubusercontent.com/97504045/161048107-4bbbafdc-87af-49c7-8e4a-b4cbf4518acb.jpeg)
 
-4. Morphological Chart.
+# 4. Morphological Chart.
 
 1.RACK and PINION
 
