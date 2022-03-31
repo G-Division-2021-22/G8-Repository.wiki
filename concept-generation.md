@@ -1,5 +1,5 @@
  
-#   ESTABLISHING FUNCTIONS
+#  1. ESTABLISHING FUNCTIONS
  1. Indicate after cleaning
 
  2. Holding the board
@@ -14,13 +14,13 @@
 
  7. Holding the switch
 
-# 3.FUNCTION TREE
+# 2.FUNCTION TREE
 
 
 ![function tree](https://user-images.githubusercontent.com/97504045/161112338-9a2ac878-cea2-47fd-a3af-2f591f946394.jpeg)
 
 
-# 4. Morphological Chart.
+# 3. Morphological Chart.
 
 1.RACK and PINION
 
