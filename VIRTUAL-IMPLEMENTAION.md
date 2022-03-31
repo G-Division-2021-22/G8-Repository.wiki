@@ -6,6 +6,8 @@
 
 2.nut
 
+![image](https://user-images.githubusercontent.com/97504045/161084747-ac6ebd45-1440-4987-ad4f-fb7324e4492c.png)
+
 3.rack
 
 4.pinion
