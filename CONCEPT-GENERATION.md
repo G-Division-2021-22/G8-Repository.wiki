@@ -24,9 +24,13 @@
 
 1.RACK and PINION
 
+Moving The Duster
+
 ![image](https://user-images.githubusercontent.com/97504045/161067434-c9712dbc-5c61-407b-a022-4c16af1a52dd.png)  
 
 2.SWITCH
+
+Read User Input
 
 ![image](https://user-images.githubusercontent.com/97504045/161068579-05e8ca4b-61f5-43ac-85f6-c3d14435b02b.png)
 
@@ -36,6 +40,8 @@
 ![image](https://user-images.githubusercontent.com/97504045/161068164-3c210936-0204-4aca-8108-668813c3f63c.png)
 
 4.DISPLAY
+
+Indication
 
 ![image](https://user-images.githubusercontent.com/97504045/161069309-103df01e-3187-4166-9661-14f431abec45.png)
 
