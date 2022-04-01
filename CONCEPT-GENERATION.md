@@ -28,7 +28,9 @@ Moving The Duster
 
 ![image](https://user-images.githubusercontent.com/97504045/161067434-c9712dbc-5c61-407b-a022-4c16af1a52dd.png)  
 
+
 2.SWITCH
+
 
 Read User Input
 
