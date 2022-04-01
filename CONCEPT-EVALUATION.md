@@ -5,7 +5,7 @@
 |1|Cleaning efficiency|7|
 |2|portable|6|
 |3|cleaning speed|6|
-|4|modular|6|
+|4|modular|6|0|
 
 # 2 PUGH CHART
 
