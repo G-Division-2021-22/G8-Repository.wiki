@@ -47,6 +47,9 @@
 
 ![rack and pinion mechanism](https://user-images.githubusercontent.com/97504045/161110667-e86dbe60-19c7-48f5-87dd-88bf865eea65.jpeg)
 
+# DESIGN IDEA 3
+
+![krish daigram](https://user-images.githubusercontent.com/97504045/161194350-0a24db48-76e7-4558-88b1-36ee35d850b9.jpeg)
 
 
 
